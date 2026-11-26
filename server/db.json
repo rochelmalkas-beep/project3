@@ -80,6 +80,24 @@
       "password": "demo1234",
       "phone": "050-0000000",
       "website": "example.com"
+    },
+    {
+      "username": "login",
+      "password": "1",
+      "name": "login",
+      "email": "login@gmail.com",
+      "phone": "1",
+      "website": "1",
+      "id": 5
+    },
+    {
+      "username": "register",
+      "password": "1",
+      "name": "1",
+      "email": "1@gmail.com",
+      "phone": "1",
+      "website": "1",
+      "id": 6
     }
   ],
   "todos": [
@@ -688,6 +706,11 @@
       "userId": 3,
       "id": 6,
       "title": "Flowers"
+    },
+    {
+      "userId": 1,
+      "title": "';ljkj",
+      "id": 7
     }
   ],
   "photos": [

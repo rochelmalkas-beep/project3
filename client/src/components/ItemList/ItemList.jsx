@@ -2,7 +2,7 @@ import { useUser } from '../../hooks/useUser';
 import { useItems } from '../../hooks/useItems';
 import { useSearchAndSort } from '../../hooks/useSearchAndSort';
 import { resolvePermission } from '../../utils/itemsHelpers';
-import ListToolbar from '../ListToolbar/ListToolbar';
+import ListToolbar from '../ListToolBar/ListToolBar';
 import ItemListStatus from '../ItemListStatus/ItemListStatus';
 import AddItemForm from '../AddItemForm/AddItemForm';
 import ItemRow from '../ItemRow/ItemRow';

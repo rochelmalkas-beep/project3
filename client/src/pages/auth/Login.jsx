@@ -13,8 +13,7 @@ function Login() {
   const navigate = useNavigate();
 
   const handleLoginSubmit = async (event) => {
-    event.preventDefault();
-
+    event.preventDefault()
     try {
       const users = await getItems('users', { username: values.username.trim() });
       const foundUser = users[0];

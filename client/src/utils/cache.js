@@ -12,7 +12,6 @@ const writeStore = (entries) => {
   try {
     sessionStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
   } catch {
-    // מכסת האחסון מלאה — מנקים כדי לא להפיל את הדף
     sessionStorage.removeItem(STORAGE_KEY);
   }
 };

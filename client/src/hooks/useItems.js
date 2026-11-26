@@ -9,7 +9,6 @@ export function useItems(resource, params, pageSize) {
     const [error, setError] = useState('');
     const [page, setPage] = useState(1);
     const [hasMore, setHasMore] = useState(false);
-    // paramsKey משמש רק ב-useEffect — אובייקט היה מפעיל את האפקט בכל רינדור
     const paramsKey = JSON.stringify(params);
 
     useEffect(() => {
@@ -48,7 +47,6 @@ export function useItems(resource, params, pageSize) {
 
     const loadMore = () => setPage((previous) => previous + 1);
 
-    // מבצע פעולה בשרת, מבטל את המטמון, ומעדכן את הרשימה המקומית
     const runItemAction = async (request, updateList) => {
         try {
             const result = await request();

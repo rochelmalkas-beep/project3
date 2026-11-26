@@ -3,6 +3,15 @@ const TIMEOUT_MS = 8000;
 
 const JSON_HEADERS = { 'Content-Type': 'application/json' };
 
+const STATUS_MESSAGES = {
+  400: 'The request was invalid. Please check your input and try again.',
+  404: 'The requested data could not be found.',
+  500: 'Something went wrong on the server. Please try again later.',
+};
+
+const messageForStatus = (status) =>
+  STATUS_MESSAGES[status] || 'Something went wrong. Please try again.';
+
 const timeoutAfter = (ms) =>
   new Promise((_, reject) => {
     setTimeout(() => reject(new Error('TIMEOUT')), ms);
@@ -14,12 +23,12 @@ async function sendRequest(url, options) {
     response = await Promise.race([fetch(url, options), timeoutAfter(TIMEOUT_MS)]);
   } catch (error) {
     if (error.message === 'TIMEOUT') {
-      throw new Error('הפעולה לא אושרה, בדקו ברשימה אם היא בוצעה לפני שתנסו שוב');
+      throw new Error('The operation was not confirmed. Check the list to see if it completed before trying again.');
     }
-    throw new Error('השרת אינו זמין, נסו שוב מאוחר יותר');
+    throw new Error('The server is unavailable. Please try again later.');
   }
   if (!response.ok) {
-    throw new Error('שגיאה בתקשורת עם השרת');
+    throw new Error(messageForStatus(response.status));
   }
   return response.json();
 }
