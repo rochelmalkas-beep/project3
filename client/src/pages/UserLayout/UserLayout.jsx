@@ -1,17 +1,16 @@
 import { useState } from 'react';
-import { Outlet, NavLink, useNavigate } from 'react-router-dom';
+import { Outlet, NavLink } from 'react-router-dom';
 import { useUser } from '../../hooks/useUser';
 import Info from '../../components/Info/Info';
 import './UserLayout.css';
 
 function UserLayout() {
   const { user, logout } = useUser();
-  const navigate = useNavigate();
   const [isInfoOpen, setIsInfoOpen] = useState(false);
 
   const handleLogoutClick = () => {
     logout();
-    navigate('/login', { replace: true });
+    window.location.replace('/login');
   };
 
   return (

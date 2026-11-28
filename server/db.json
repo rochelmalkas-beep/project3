@@ -1,103 +1,40 @@
 {
   "users": [
     {
-      "id": 1,
-      "name": "Leanne Graham",
       "username": "Bret",
-      "email": "Sincere@april.biz",
       "password": "Bret1",
-      "address": {
-        "street": "Kulas Light",
-        "suite": "Apt. 556",
-        "city": "Gwenborough",
-        "zipcode": "92998-3874",
-        "geo": {
-          "lat": "-37.3159",
-          "lng": "81.1496"
-        }
-      },
+      "name": "Leanne Graham",
+      "email": "Sincere@april.biz",
       "phone": "1-770-736-8031 x56442",
       "website": "hildegard.org",
-      "company": {
-        "name": "Romaguera-Crona",
-        "catchPhrase": "Multi-layered client-server neural-net",
-        "bs": "harness real-time e-markets"
-      }
+      "id": 1
     },
     {
-      "id": 2,
+      "username": "Ant",
+      "password": "Ant1",
       "name": "Ervin Howell",
-      "username": "Antonette",
       "email": "Shanna@melissa.tv",
-      "password": "Anto-River84$x",
-      "address": {
-        "street": "Victor Plains",
-        "suite": "Suite 879",
-        "city": "Wisokyburgh",
-        "zipcode": "90566-7771",
-        "geo": {
-          "lat": "-43.9509",
-          "lng": "-34.4618"
-        }
-      },
       "phone": "010-692-6593 x09125",
       "website": "anastasia.net",
-      "company": {
-        "name": "Deckow-Crist",
-        "catchPhrase": "Proactive didactic contingency",
-        "bs": "synergize scalable supply-chains"
-      }
+      "id": 2
     },
     {
-      "id": 3,
-      "name": "Clementine Bauch",
       "username": "Samantha",
-      "email": "Nathan@yesenia.net",
       "password": "Sam_Lantern91#k",
-      "address": {
-        "street": "Douglas Extension",
-        "suite": "Suite 847",
-        "city": "McKenziehaven",
-        "zipcode": "59590-4157",
-        "geo": {
-          "lat": "-68.6102",
-          "lng": "-47.0653"
-        }
-      },
+      "name": "Clementine Bauch",
+      "email": "Nathan@yesenia.net",
       "phone": "1-463-123-4447",
       "website": "ramiro.info",
-      "company": {
-        "name": "Romaguera-Jacobson",
-        "catchPhrase": "Face to face bifurcated interface",
-        "bs": "e-enable strategic applications"
-      }
+      "id": 3
     },
     {
-      "id": 4,
-      "name": "Demo User",
       "username": "demo",
-      "email": "demo@example.com",
       "password": "demo1234",
+      "name": "Demo User",
+      "email": "demo@example.com",
       "phone": "050-0000000",
-      "website": "example.com"
-    },
-    {
-      "username": "login",
-      "password": "1",
-      "name": "login",
-      "email": "login@gmail.com",
-      "phone": "1",
-      "website": "1",
-      "id": 5
-    },
-    {
-      "username": "register",
-      "password": "1",
-      "name": "1",
-      "email": "1@gmail.com",
-      "phone": "1",
-      "website": "1",
-      "id": 6
+      "website": "example.com",
+      "id": 4
     }
   ],
   "todos": [
@@ -373,7 +310,7 @@
     },
     {
       "postId": 1,
-      "userId": 1,
+      "userId": 2,
       "id": 2,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -381,7 +318,7 @@
     },
     {
       "postId": 1,
-      "userId": 1,
+      "userId": 3,
       "id": 3,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -389,7 +326,7 @@
     },
     {
       "postId": 2,
-      "userId": 1,
+      "userId": 3,
       "id": 5,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -397,7 +334,7 @@
     },
     {
       "postId": 2,
-      "userId": 1,
+      "userId": 2,
       "id": 6,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -405,7 +342,7 @@
     },
     {
       "postId": 3,
-      "userId": 1,
+      "userId": 3,
       "id": 7,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -413,7 +350,7 @@
     },
     {
       "postId": 3,
-      "userId": 1,
+      "userId": 2,
       "id": 8,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -429,7 +366,7 @@
     },
     {
       "postId": 4,
-      "userId": 1,
+      "userId": 2,
       "id": 10,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -445,7 +382,7 @@
     },
     {
       "postId": 4,
-      "userId": 1,
+      "userId": 2,
       "id": 12,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -461,7 +398,7 @@
     },
     {
       "postId": 5,
-      "userId": 1,
+      "userId": 2,
       "id": 14,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -469,7 +406,7 @@
     },
     {
       "postId": 5,
-      "userId": 1,
+      "userId": 3,
       "id": 15,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -477,7 +414,7 @@
     },
     {
       "postId": 6,
-      "userId": 1,
+      "userId": 2,
       "id": 16,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -485,7 +422,7 @@
     },
     {
       "postId": 6,
-      "userId": 1,
+      "userId": 3,
       "id": 17,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -493,7 +430,7 @@
     },
     {
       "postId": 6,
-      "userId": 1,
+      "userId": 2,
       "id": 18,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -501,7 +438,7 @@
     },
     {
       "postId": 7,
-      "userId": 1,
+      "userId": 3,
       "id": 19,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -509,7 +446,7 @@
     },
     {
       "postId": 7,
-      "userId": 1,
+      "userId": 2,
       "id": 20,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -525,7 +462,7 @@
     },
     {
       "postId": 8,
-      "userId": 1,
+      "userId": 2,
       "id": 22,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -541,7 +478,7 @@
     },
     {
       "postId": 8,
-      "userId": 1,
+      "userId": 2,
       "id": 24,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -557,7 +494,7 @@
     },
     {
       "postId": 9,
-      "userId": 1,
+      "userId": 2,
       "id": 26,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -565,7 +502,7 @@
     },
     {
       "postId": 9,
-      "userId": 1,
+      "userId": 3,
       "id": 27,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -573,7 +510,7 @@
     },
     {
       "postId": 10,
-      "userId": 1,
+      "userId": 2,
       "id": 28,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -581,7 +518,7 @@
     },
     {
       "postId": 10,
-      "userId": 1,
+      "userId": 3,
       "id": 29,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -589,7 +526,7 @@
     },
     {
       "postId": 10,
-      "userId": 1,
+      "userId": 2,
       "id": 30,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -597,7 +534,7 @@
     },
     {
       "postId": 11,
-      "userId": 1,
+      "userId": 3,
       "id": 31,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",
@@ -605,7 +542,7 @@
     },
     {
       "postId": 11,
-      "userId": 1,
+      "userId": 2,
       "id": 32,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -621,7 +558,7 @@
     },
     {
       "postId": 12,
-      "userId": 1,
+      "userId": 2,
       "id": 34,
       "title": "Great explanation",
       "email": "Eliza@gardner.biz",
@@ -637,7 +574,7 @@
     },
     {
       "postId": 12,
-      "userId": 1,
+      "userId": 2,
       "id": 36,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -653,7 +590,7 @@
     },
     {
       "postId": 13,
-      "userId": 1,
+      "userId": 2,
       "id": 38,
       "title": "I had the same problem",
       "email": "Nikita@garfield.biz",
@@ -661,7 +598,7 @@
     },
     {
       "postId": 13,
-      "userId": 1,
+      "userId": 3,
       "id": 39,
       "title": "Nice summary",
       "email": "Lew@alysha.tv",

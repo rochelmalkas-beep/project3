@@ -1,4 +1,4 @@
-import { useNavigate, Link } from 'react-router-dom';
+import { useNavigate,Navigate, Link } from 'react-router-dom';
 import { useForm } from '../../hooks/useForm';
 import { useUser } from '../../hooks/useUser';
 import { getItems } from '../../api/api';
@@ -9,7 +9,7 @@ function Login() {
     username: '',
     password: '',
   });
-  const { login } = useUser();
+  const { login ,user} = useUser();
   const navigate = useNavigate();
 
   const handleLoginSubmit = async (event) => {
@@ -32,6 +32,9 @@ function Login() {
       setValues({ ...values, password: '' });
     }
   };
+    if (user) {
+    return <Navigate to={`/${user.username}`} replace />;
+  }
 
   return (
     <div className="auth-page">
