@@ -7,14 +7,14 @@ const PLACEHOLDER_BY_FIELD = {
   body: 'Content',
 };
 
-function AddItemForm({ onAdd, initialValues = { title: '' }, requiredField = 'title' }) {
+function AddItemForm({ onAdd, initialValues = { title: '' } }) {
   const { values, handleChange, resetForm, errorMessage, setErrorMessage } = useForm(initialValues);
 
-  const handleAddClick = async () => {
+  const handleAdd = async () => {
     const trimmedValues = Object.fromEntries(
       Object.entries(values).map(([key, value]) => [key, value.trim()])
     );
-    if (!trimmedValues[requiredField]) {
+    if (!trimmedValues.title) {
       setErrorMessage('Please fill in this field');
       return;
     }
@@ -39,7 +39,7 @@ function AddItemForm({ onAdd, initialValues = { title: '' }, requiredField = 'ti
       })}
 
       <div className="add-item-form__actions">
-        <button className="btn btn-primary" onClick={handleAddClick}>Add</button>
+        <button className="btn btn-primary" onClick={handleAdd}>Add</button>
         {errorMessage && <p className="error-message">{errorMessage}</p>}
       </div>
     </div>

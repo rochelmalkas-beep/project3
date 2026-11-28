@@ -1,28 +1,14 @@
 import { useState } from 'react';
-
-const EDITABLE_FIELDS = ['title', 'body', 'url'];
-
 const isNonEmptyString = (value) => typeof value === 'string' && value.trim() !== '';
 
-/**
- * titleField - שם השדה בטופס העריכה (ברירת מחדל 'title')
- * itemTitleField - שם השדה בפריט עצמו, אם שונה (לתגובות: name)
- */
-export function useItemEditor(item, onUpdate, titleField = 'title', itemTitleField = titleField) {
+export function useItemEditor(item, onUpdate) {
     const [isEditing, setIsEditing] = useState(false);
     const [draftFields, setDraftFields] = useState({});
-
-    const fields = [titleField, 'body', 'url'];
-
-    // השדה בטופס נקרא titleField, אבל בפריט עצמו הוא יכול להיקרא אחרת (לתגובות: name)
-    const isTitle = (field) => field === titleField;
-    const readField = (field) => item[isTitle(field) ? itemTitleField : field];
-
-    // רק שדות שקיימים בפריט ואינם ריקים (לפוסט: title+body, לתמונה: title+url)
-    const editableFields = fields.filter((field) => isNonEmptyString(readField(field)));
+    const fields = ['title', 'body', 'url'];
+    const editableFields = fields.filter((field) => isNonEmptyString(item[field]));
 
     const startEditing = () => {
-        setDraftFields(Object.fromEntries(editableFields.map((field) => [field, readField(field)])));
+        setDraftFields(Object.fromEntries(editableFields.map((field) => [field, item[field]])));
         setIsEditing(true);
     };
 
@@ -38,10 +24,8 @@ export function useItemEditor(item, onUpdate, titleField = 'title', itemTitleFie
         for (const field of editableFields) {
             const newValue = draftFields[field].trim();
             if (!newValue) return; // לא שומרים שדה ריק
-            // "title" בטופס נשמר ל-DB בשם itemTitleField (לתגובות: name)
-            if (newValue !== readField(field)) changes[isTitle(field) ? itemTitleField : field] = newValue;
+            if (newValue !== item[field]) changes[field] = newValue;
         }
-
         setIsEditing(false);
         if (Object.keys(changes).length > 0) {
             await onUpdate(changes);

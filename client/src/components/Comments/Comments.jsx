@@ -2,7 +2,6 @@ import ItemList from '../ItemList/ItemList';
 import { useUser } from '../../hooks/useUser';
 import './Comments.css';
 
-// התוכן קודם, והחתימה (האימייל) אחריו
 const renderCommentExtras = (comment) => (
   <>
     <span className="comments__body">{comment.body}</span>
@@ -10,12 +9,11 @@ const renderCommentExtras = (comment) => (
   </>
 );
 
-// בטופס השדה נקרא "title"; ל-db נכתב כ-"name"
 const createNewComment = (postId, email) => (userId, { title, body }) => ({
   postId,
   userId,
   email,
-  name: title,
+  title,
   body,
 });
 
@@ -33,7 +31,6 @@ function Comments({ postId }) {
         title="Comments"
         params={{ postId }}
         newItemFields={{ title: '', body: '' }}
-        itemTitleField="name"
         alwaysOpen
         showId={false}
         createNewItem={createNewComment(postId, user.email)}

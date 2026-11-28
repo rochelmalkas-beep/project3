@@ -1,6 +1,7 @@
 import { useNavigate, Link } from 'react-router-dom';
 import { useForm } from '../../hooks/useForm';
 import { getItems } from '../../api/api';
+import { RESERVED_USERNAMES } from '../../utils/reservedUsernames';
 import './auth.css';
 
 function Register() {
@@ -17,7 +18,18 @@ function Register() {
     const password = values.password;
 
     try {
-      if (values.password !== values.verPassword) {
+      if (RESERVED_USERNAMES.includes(username.toLowerCase())) {
+        setErrorMessage('This username is reserved, please choose another');
+        setValues({ ...values, username: '' });
+        return;
+      }
+
+      if (password.length < 4) {
+        setErrorMessage('Password must be at least 4 characters');
+        return;
+      }
+
+      if (password !== values.verPassword) {
         setErrorMessage('Passwords do not match');
         setValues({ ...values, password: '', verPassword: '' });
         return;

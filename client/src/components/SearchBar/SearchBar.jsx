@@ -2,7 +2,7 @@ import SelectField from '../SelectField/SelectField';
 import './SearchBar.css';
 
 function SearchBar({ searchOptions, searchField, searchText, onFieldChange, onTextChange }) {
-  const selectedOption = searchOptions.find((option) => option.value === searchField);
+  const selectedOption = searchOptions.find((option) => option.value === searchField)
 
   return (
     <div className="search-bar">

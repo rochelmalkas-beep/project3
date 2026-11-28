@@ -2,7 +2,6 @@ import { useState } from 'react';
 import Comments from '../Comments/Comments';
 import './PostExtras.css';
 
-// הנפתח/נסגר מתבצע בלחיצה על שורת הפריט (ה-head של ItemRow)
 function PostExtras({ post }) {
   const [showComments, setShowComments] = useState(false);
 

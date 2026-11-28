@@ -21,18 +21,15 @@ function ItemList({
   isOwner = true,
   newItemFields = { title: '' },
   noMoreMessage = 'No more items',
-  titleField = 'title',
-  itemTitleField = titleField,
-  requiredField = 'title',
   alwaysOpen = false,
   selectButton = false,
   showId = true,
   layout = 'column',
 }) {
   const { user } = useUser();
-  const itemsParams = params || { userId: user.id };
+  const itemsParams = params || { userId: user.id }
   const { items, isLoading, error, hasMore, loadMore, addNewItem, updateExistingItem, removeItem } =
-    useItems(resource, itemsParams, pageSize);
+  useItems(resource, itemsParams, pageSize);
   const search = useSearchAndSort(items, searchOptions);
 
   const handleAdd = (newValues) => addNewItem(createNewItem(user.id, newValues));
@@ -45,7 +42,7 @@ function ItemList({
 
       <ListToolbar searchOptions={searchOptions} sortOptions={sortOptions} search={search} />
 
-      <AddItemForm onAdd={handleAdd} initialValues={newItemFields} requiredField={requiredField} />
+      <AddItemForm onAdd={handleAdd} initialValues={newItemFields} />
 
       <ItemListStatus
         isLoading={isLoading}
@@ -58,8 +55,6 @@ function ItemList({
           <ItemRow
             key={item.id}
             item={item}
-            titleField={titleField}
-            itemTitleField={itemTitleField}
             alwaysOpen={alwaysOpen}
             selectButton={selectButton}
             showId={showId}

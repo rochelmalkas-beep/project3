@@ -6,7 +6,7 @@ export function useSearchAndSort(items, searchOptions) {
   const [searchField, , setValues] = useUrlState(
     'searchField',
     searchOptions[0]?.value || ''
-  );
+  )
   const [searchText, setSearchText] = useUrlState('searchText', '');
   const [sortField, setSortField] = useUrlState('sortField', '');
 
